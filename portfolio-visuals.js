@@ -2,9 +2,9 @@
 const MizanPortfolioVisuals=(function portfolioVisuals(){
  const E=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
  const palettes=[
- {name:['Forest / Olive','Hutan / Zaitun'],key:'forestDark',bg:'101D16',ink:'FFFFFF',accent:'C7E69E',muted:'C3D5BD',panel:'223927',chart:['367D44','A6B65F'],iconInk:'203927'},
- {name:['Editorial / Ivory','Editorial / Gading'],key:'light',bg:'F7F4ED',ink:'203927',accent:'32663A',muted:'54654C',panel:'E2E8D7',chart:['32663A','94AA68'],iconInk:'FFFFFF'},
- {name:['Forest / Mint','Hutan / Hijau muda'],key:'forest',bg:'203A26',ink:'F0FDF4',accent:'D6E8AC',muted:'D5E3C7',panel:'31543A',chart:['367D44','A6B65F'],iconInk:'203927'},
+ {name:['Forest / Olive','Hutan / Zaitun'],key:'forestDark',bg:'101D16',ink:'FFFFFF',accent:'D2AC64',muted:'E0DDD0',panel:'151716',chart:['367D44','B28943'],iconInk:'151716'},
+ {name:['Editorial / Ivory','Editorial / Gading'],key:'light',bg:'F7F4ED',ink:'203927',accent:'32663A',muted:'54654C',panel:'E8E1D2',chart:['32663A','B28943'],iconInk:'FFFFFF'},
+ {name:['Forest / Mint','Hutan / Hijau muda'],key:'forest',bg:'203A26',ink:'F6F2E8',accent:'F6F2E8',muted:'E0DDD0',panel:'151716',chart:['367D44','B28943'],iconInk:'151716'},
  {name:['Executive / Gold','Eksekutif / Emas'],key:'gold',bg:'242421',ink:'FFF8E8',accent:'EBC77B',muted:'D5CFBC',panel:'38352D',chart:['765526','C79C45'],iconInk:'242421'},
  {name:['Terracotta / Sand','Terakota / Pasir'],key:'clay',bg:'F7EFE4',ink:'462A21',accent:'A4452E',muted:'765144',panel:'EBD7C6',chart:['A4452E','C79058'],iconInk:'FFFFFF'},
  {name:['Burgundy / Rose','Burgundi / Mawar'],key:'wine',bg:'301D23',ink:'FFF3EB',accent:'EAB0A3',muted:'D6B9B9',panel:'4A2B34',chart:['853A4A','C78D84'],iconInk:'301D23'},
@@ -28,10 +28,10 @@ const MizanPortfolioVisuals=(function portfolioVisuals(){
  const info=`<div class="biz-page biz-plum">${brand('MERIDIAN / DELIVERY')}<h4>${L('90-day transformation roadmap','Pelan transformasi 90 hari')}</h4>${[[L('Days 1–30','Hari 1–30'),L('Discover & design','Teroka & reka'),L('Map workflows and baseline KPIs','Petakan aliran kerja dan KPI asas')],[L('Days 31–60','Hari 31–60'),L('Build & validate','Bina & sahkan'),L('Test automation with sample data','Uji automasi dengan data contoh')],[L('Days 61–90','Hari 61–90'),L('Deploy & measure','Laksana & ukur'),L('Train teams and assess pilot results','Latih pasukan dan nilai hasil rintis')]].map(([when,title,detail])=>`<div class="biz-phase"><b>${when}</b><div><strong>${title}</strong><small>${detail}</small></div></div>`).join('')}${footer()}</div>`;
  const sheet=`<div class="biz-page biz-paper">${brand('LEDGER / FINANCE')}<h4>${L('FY2026 revenue tracker','Penjejak hasil TK2026')}</h4>${table([L('Period','Tempoh'),L('Actual ($)','Sebenar ($)'),L('Budget ($)','Bajet ($)'),L('Var.','Varians')],financialRows)}<div class="biz-sheet-total"><span>${L('Annual total','Jumlah tahunan')}</span><b>$4,200,000</b></div><p class="biz-insight">${L('Variance = (actual − budget) / budget','Varians = (sebenar − bajet) / bajet')}</p>${footer()}</div>`;
  const examples=[
- [L('Board-level business review','Ulasan perniagaan peringkat lembaga'),'PPTX · Executive / Gold','ppt&theme=gold',cover],
- [L('Market expansion assessment','Penilaian peluasan pasaran'),'PPTX · Terracotta / Sand','ppt&theme=clay',market],
- [L('Quarterly revenue vs. budget','Hasil suku tahunan berbanding bajet'),'Chart · '+L('Column','Lajur'),'chart&type=bar&accent=%23367d44&sample=revenue',chart()],
- [L('Operating margin trend','Trend margin operasi'),'Chart · '+L('Line','Garis'),'chart&type=line&accent=%23926044&sample=margin',chart(true)],
+ [L('Board-level business review','Ulasan perniagaan peringkat lembaga'),'PPTX · '+L('Executive / Gold','Eksekutif / Emas'),'ppt&theme=gold',cover],
+ [L('Market expansion assessment','Penilaian peluasan pasaran'),'PPTX · '+L('Terracotta / Sand','Terakota / Pasir'),'ppt&theme=clay',market],
+ [L('Quarterly revenue vs. budget','Hasil suku tahunan berbanding bajet'),L('Chart','Carta')+' · '+L('Column','Lajur'),'chart&type=bar&accent=%23367d44&sample=revenue',chart()],
+ [L('Operating margin trend','Trend margin operasi'),L('Chart','Carta')+' · '+L('Line','Garis'),'chart&type=line&accent=%23926044&sample=margin',chart(true)],
  [L('Operational efficiency briefing','Taklimat kecekapan operasi'),'DOCX · '+L('Executive brief','Ringkasan eksekutif'),'content&format=docx',doc],
  [L('Transformation roadmap','Pelan transformasi'),'SVG · '+L('Process infographic','Infografik proses'),'content&format=svg',info],
  [L('Revenue and budget tracker','Penjejak hasil dan bajet'),'XLSX · '+L('Financial tracking','Penjejakan kewangan'),'content&format=xlsx',sheet]
@@ -43,7 +43,7 @@ const MizanPortfolioVisuals=(function portfolioVisuals(){
  const originals=[...rail.children];if(!reduced){
   originals.forEach(card=>{const clone=card.cloneNode(true);clone.setAttribute('aria-hidden','true');clone.querySelectorAll('a,button').forEach(a=>a.tabIndex=-1);rail.append(clone)});
   let hover=false,focus=false,touch=false,frame=0,last=0,pos=0,period=0,dead=false;
-  const measure=()=>{const next=rail.children[originals.length].offsetLeft-originals[0].offsetLeft;if(next>0){period=next;pos=period;rail.scrollLeft=pos}};
+  const measure=()=>{const next=rail.children[originals.length].offsetLeft-originals[0].offsetLeft;if(next>0){const previous=period;period=next;pos=previous>0?Math.min(rail.scrollLeft,rail.scrollWidth-rail.clientWidth):period;rail.scrollLeft=pos}};
   const run=now=>{if(dead)return;const elapsed=last?Math.min(now-last,50):0;last=now;if(period>0&&!hover&&!focus&&!touch&&!document.hidden){pos-=elapsed*.031;if(pos<0)pos+=period;rail.scrollLeft=pos}else pos=rail.scrollLeft;frame=requestAnimationFrame(run)};
   rail.addEventListener('mouseenter',()=>hover=true);rail.addEventListener('mouseleave',()=>hover=false);rail.addEventListener('focusin',()=>focus=true);rail.addEventListener('focusout',e=>focus=rail.contains(e.relatedTarget));rail.addEventListener('touchstart',()=>touch=true,{passive:true});rail.addEventListener('touchend',()=>touch=false,{passive:true});rail.addEventListener('touchcancel',()=>touch=false,{passive:true});
   measure();frame=requestAnimationFrame(run);window.addEventListener('resize',measure,{passive:true});window.addEventListener('pagehide',()=>{dead=true;cancelAnimationFrame(frame)},{once:true});
