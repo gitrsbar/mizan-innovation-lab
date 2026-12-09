@@ -31,3 +31,8 @@ input,textarea,select{background:#F6F2E8;color:#171917;border-color:#9D916F;colo
 @media(max-width:740px){.show-card{flex-basis:min(86vw,365px)}.show-thumb{height:243px}.editorial-break{grid-template-columns:1fr;gap:17px;padding:15px}.editorial-break img{height:190px}.biz-page h4{font-size:19px}}
 @media(max-width:380px){.show-card{flex-basis:88vw}.show-thumb{height:246px;padding:8px}.biz-page{padding:10px}.biz-table{font-size:8px}.biz-table th,.biz-table td{padding:4px 3px}.biz-kpi b{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.showcase-rail{scrollbar-width:auto;scrollbar-color:var(--gold) var(--black)}.showcase-rail::-webkit-scrollbar{display:block;height:8px}.showcase-rail::-webkit-scrollbar-thumb{background:var(--gold)}}
+
+/* Ensure all native controls and dynamic components have square corners. */
+input::file-selector-button{border-radius:0;background:#D2AC64;color:#151716;border:1px solid #B28943;padding:6px 9px;font-family:Arial,Helvetica,sans-serif}
+.show-thumb{height:280px}.biz-page h4{overflow-wrap:anywhere}.biz-phase{padding:7px 0}.biz-page{gap:6px}.biz-insight{line-height:1.4}.showcase-rail:focus-visible{outline:2px solid #D2AC64;outline-offset:3px}
+@media(max-width:740px){.show-thumb{height:280px}}@media(max-width:380px){.show-thumb{height:285px}}
