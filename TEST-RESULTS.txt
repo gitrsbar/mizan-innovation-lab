@@ -1,0 +1,35 @@
+en-forestDark.pptx generated and XML validated
+en-light.pptx generated and XML validated
+en-forest.pptx generated and XML validated
+en-bar.png generated
+en-bar-chart.pptx generated and XML validated
+en-line.png generated
+en-line-chart.pptx generated and XML validated
+en-doughnut.png generated
+en-doughnut-chart.pptx generated and XML validated
+en-data.csv generated
+en-config.json generated
+en-content.docx generated and XML validated
+en-content.pptx generated and XML validated
+en-content.xlsx generated and XML validated
+en-content.svg generated
+en-review.txt generated
+ms-forestDark.pptx generated and XML validated
+ms-light.pptx generated and XML validated
+ms-forest.pptx generated and XML validated
+ms-bar.png generated
+ms-bar-chart.pptx generated and XML validated
+ms-line.png generated
+ms-line-chart.pptx generated and XML validated
+ms-doughnut.png generated
+ms-doughnut-chart.pptx generated and XML validated
+ms-data.csv generated
+ms-config.json generated
+ms-content.docx generated and XML validated
+ms-content.pptx generated and XML validated
+ms-content.xlsx generated and XML validated
+ms-content.svg generated
+ms-review.txt generated
+Isolated browser rendering: all 11 routes in both languages, desktop and 375px mobile, switch link targets, invalid numeric input. No uncaught errors.
+Navigation and actual downloads blocked by browser policy; file blobs captured and validated. Chart.js CDN not tested.
+Additional checks: PNG files verified with Pillow; JSON parsed; SVG XML parsed; XLSX SUM formula present in both languages.
