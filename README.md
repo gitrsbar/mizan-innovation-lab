@@ -69,3 +69,14 @@ The dedicated PowerPoint Studio generates eight wide-format slides, including tw
 ## Homepage and document visual upgrade
 
 The home page includes animated career counters, a seven-example scrollable carousel with previous/next and pause controls, reduced-motion support, and an interactive workflow explorer. Carousel previews are illustrative original designs using synthetic data; they are not screenshots of actual Office output or client work. Deep links select the appropriate template, chart type/accent, or content format. PPTX Studio now offers eight color palettes. Each palette applies to slides, native charts and table headers, PNG icons, and the default illustration. The Word export now contains three logical sections: a branded briefing with embedded action icons, an editable native table, and a visual section with embedded PNG chart and process infographic. The data table remains editable; the PNG graphics are raster objects and their data cannot be edited directly in Word. The public demo uses no customer APIs or remote image search. Customer integration notes describe Pexels/Openverse and authorized internal asset APIs, subject to rights, limits, secure credentials, and approval. Mocked document-package checks are not a substitute for opening the actual exported files in desktop Office.
+
+## Editorial visual refinement
+
+The site uses forest green, ivory, metallic gold, and near-black, with square corners throughout the web UI. The home gallery moves continuously from left to right, pauses automatically during hover, focus, touch, or background tabs, and becomes a manually scrollable gallery when reduced motion is enabled. No playback or navigation buttons are shown. All seven gallery examples use illustrative business scenarios and synthetic data; the gallery previews are original mock deliverables, not customer work. The revenue and operating margin cards open corresponding editable chart datasets. The other cards open the relevant studio and format/template, not a reproduction of the exact mock preview.
+
+### Stock photography credits
+
+- Nataliya Vaitkevich, [A Notebook beside a Laptop with Graphs](https://www.pexels.com/photo/a-notebook-beside-a-laptop-with-graphs-6120209/), used in the homepage information-design section.
+- Ann poan, [Opened magazine on desk near cup and plant leaves](https://www.pexels.com/photo/opened-magazine-on-desk-near-cup-and-plant-leaves-5797993/), used on the publishing page.
+
+Both photos are used under the [Pexels License](https://www.pexels.com/license/). The site references the Pexels-hosted JPEGs with width parameters and visible credits. Network access to the external image host is required. No photo depicts the portfolio owner or their actual workspace.
