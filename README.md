@@ -61,3 +61,7 @@ See `TEST-RESULTS.txt`. This revision was checked through isolated Chromium HTML
 ## Files
 
 `index.html` / `ms.html`: English and Bahasa Melayu site pages; `style.css`: shared styling; `app.js` / `app-ms.js`: localized demo logic; `vendor/`: original library bundles and licenses; `.nojekyll`: static hosting; `README.md`: setup; `TEST-RESULTS.txt`: QA evidence.
+
+## Enhanced PowerPoint Studio
+
+The dedicated PowerPoint Studio generates eight wide-format slides, including two native editable charts (column and line), an editable PowerPoint table, embedded PNG icons, and an original raster illustration. An optional local PNG or JPEG upload replaces the illustration (maximum 8 MB). Both charts and the table use the same validated 2–6-row dataset. All three themes use Arial and the original green palette. Sample data is synthetic; the browser preview is approximate. Content Studio retains its separate four-slide export. No LLM or external image service is required.
